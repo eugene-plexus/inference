@@ -1,5 +1,15 @@
 # eugene-plexus-inference
 
+> **Retired as of 2026-09-08.** This is the former training platform's serving
+> component, not the current inference implementation. The documentation below is
+> historical. Its contracts were removed from current specs; retain the historical
+> pin. The repository remains unarchived on GitHub, but is not an active component.
+> Current inference supervises upstream engines with
+> [agent](https://github.com/eugene-plexus/agent), routes through
+> [gateway](https://github.com/eugene-plexus/gateway), and adapts backends with
+> [inference-driver](https://github.com/eugene-plexus/inference-driver).
+> See the [project overview](https://github.com/eugene-plexus/specs#readme).
+
 Local model serving with OpenAI-compatible endpoints for [Eugene Plexus](https://github.com/eugene-plexus).
 
 ## What this is
